@@ -76,9 +76,3 @@ for d, label in k_neighbors:
         'k--'
     )
 
-plt.xlabel("Feature 1")
-plt.ylabel("Feature 2")
-plt.title("KNN Classification using Matplotlib")
-plt.legend()
-plt.grid(True)
-plt.show()
